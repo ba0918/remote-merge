@@ -35,7 +35,7 @@ test-utils = ["remote-merge-ssh/test-utils"]
 sha2 = "0.11"
 remote-merge-core = { path = "../remote-merge-core", features = ["test-utils"] }
 russh = "0.66"
-walkdir = "2"
+walkdir = "3"
 tempfile = "3"
 proptest = "1.11.0"
 rand = { version = "0.10", default-features = false, features = ["thread_rng"] }
